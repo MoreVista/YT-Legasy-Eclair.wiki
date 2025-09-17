@@ -1,5 +1,5 @@
 # YT-Legasy-Eclair Wikiへようこそ!
-[English Page is Here](Home)
+[English Page is Here](Home) <br>
 このページでは、本アプリの使い方を説明しています。
 
 # 目次
@@ -11,4 +11,5 @@
 [動画再生に使用するアプリの設定]()
 ## 機能の説明
 [設定ウィンドウ]()
+<br>
 [再生ウィンドウ]()
