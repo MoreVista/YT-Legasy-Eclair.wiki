@@ -1,4 +1,5 @@
 # YT-Legasy-Eclair Wikiへようこそ!
+[English Page is Here](Home)
 このページでは、本アプリの使い方を説明しています。
 
 # 目次
